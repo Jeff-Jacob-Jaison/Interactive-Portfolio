@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@400;500;600;700&display=swap');
+
+:root {
+  /* DESIGN MODE (Default) */
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-mono: 'Fira Code', monospace;
+
+  /* Primary palette colors */
+  --color-maroon: #2b1b1f;
+  --color-cream: #d6c1b2;
+
+  /* Shades */
+  --color-maroon-dark: #1a1012;
+  --color-maroon-light: #3e272d;
+  --color-cream-light: #e8d7cb;
+  --color-cream-dark: #b89f8d;
+
+  /* Theme Variables */
+  --bg-color: var(--color-maroon-dark);
+  --header-bg: var(--color-maroon);
+  --hero-bg: var(--color-cream);
+
+  --text-light: var(--color-cream-light);
+  --text-nav: var(--color-cream);
+  --text-dark: var(--color-maroon-dark);
+
+  /* Shared UI Elements */
+  --border-radius-lg: 24px;
+  --border-radius-md: 20px;
+  --border-radius-sm: 100px;
+  --card-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  --hover-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+  --border-light: rgba(255, 255, 255, 0.08);
+
+  /* Section specific backgrounds */
+  --about-bg: var(--bg-color);
+  --skills-bg: var(--bg-color);
+  --projects-bg: var(--color-maroon);
+
+  /* Component accents */
+  --btn-bg: var(--color-cream);
+  --btn-text: var(--color-maroon-dark);
+  --btn-hover: var(--color-cream-light);
+  --tag-bg: rgba(43, 27, 31, 0.1);
+  --tag-border: rgba(43, 27, 31, 0.2);
+  --tag-text: var(--color-maroon-dark);
+
+  /* Card specific */
+  --card-bg: linear-gradient(145deg, var(--color-maroon), rgba(43, 27, 31, 0.8));
+  --card-border: rgba(255, 255, 255, 0.03);
+  --card-hover-border: rgba(214, 193, 178, 0.15);
+}
+
+
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-light);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+  min-height: 100vh;
+  cursor: none;
+}
+
+a, button {
+  cursor: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
